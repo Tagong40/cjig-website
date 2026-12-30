@@ -1,0 +1,22 @@
+slides:
+  - image: /images/photos/march.jpg
+    alt: "Four men smiling and talking at a street march in Ghana, with placards behind them"
+    credit: "CDD-Ghana"
+    position: "50% 20%"
+  - image: /images/photos/speaker.jpg
+    alt: "A woman in a red headscarf speaking into a microphone"
+    credit: "CDD-Ghana"
+    position: "64% 30%"
+  - image: /images/photos/group.jpg
+    alt: "Young people cheering with raised fists at Black Star Square in Accra"
+    credit: "CDD-Ghana"
+    position: "50% 45%"
+  - image: /images/photos/panel.jpg
+    alt: "A woman speaking at a podium beside a panel of seated speakers"
+    credit: ""
+    position: "30% 88%"
+updates:
+  - text: Ghana is the only major producer that still keeps a full statutory monopsony over cocoa purchases.
+    date: 2026-12-15
+  - text: Board member Nick Opoku and Yao Mfodwo of Ohene Cocoa on cocoa since independence, and what lies ahead.
+    date: 2026-11-10
